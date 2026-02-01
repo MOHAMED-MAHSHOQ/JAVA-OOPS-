@@ -1,4 +1,13 @@
 package AbstractClasss;
 
-public class Abstract {
+abstract class Abstract {
+     static final int age=20;
+
+
+
+    Abstract(){
+
+        System.out.println("happy");
+    }
 }
+

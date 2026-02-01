@@ -1,4 +1,9 @@
 package AbstractClasss;
 
-public class Parent {
+public abstract class Parent {
+    static void who(){
+        System.out.println("Mahshoq FYS");
+    }
+    abstract public void aim();
+
 }
